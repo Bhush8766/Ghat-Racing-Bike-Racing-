@@ -1,4 +1,4 @@
-<img width="1600" height="739" alt="image" src="https://github.com/user-attachments/assets/18a45a6f-70b3-45b7-a035-e33972554846" /># 🏍️ Ghat Rider
+# 🏍️ Ghat Rider
 
 **Ghat Rider** is a 2D motorcycle hill-riding game that runs directly in a web browser. Ride across hilly terrain, balance your bike, collect coins and diamonds, manage fuel, complete distance milestones, and unlock new bikes and road environments.
 
